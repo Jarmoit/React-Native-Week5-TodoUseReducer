@@ -15,12 +15,12 @@ export default function ListGiveInput({ input, setInput, addItem }: ListInputPro
         style={styles.input}
         value={input}
         onChangeText={setInput}
-        placeholder="Enter task"
+        placeholder="Add a new task"
         placeholderTextColor="#888"
         underlineColor="transparent"
       />
       <Pressable onPress={addItem}>
-        <Text style={styles.button}>Save</Text>
+        <Text style={styles.button}>Add</Text>
       </Pressable>
     </View>
   );
@@ -32,17 +32,24 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginVertical: 0,
     width: '90%',
+    marginBottom: 10,
   },
   input: {
     flex: 1,
     marginRight: 10,
     backgroundColor: '#fff',
-    borderWidth: 0,
+    
     elevation: 0,
     color: '#000',
+    borderRadius: 8,
+    
+    
   },
   button: {
     fontSize: 20,
-    color: '#5757ff',
+    color: '#fff',
+    backgroundColor: '#3e5',
+    padding: 14,
+    borderRadius: 8,
   },
 });

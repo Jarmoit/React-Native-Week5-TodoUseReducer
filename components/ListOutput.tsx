@@ -23,7 +23,10 @@ export default function ListOutput({ items, toggleCrossed }: ListOutputProps) {
           <Text
             style={[
               styles.itemText,
-              {textDecorationLine: item.crossed ? "line-through" : "none" }
+              {textDecorationLine: item.crossed ? "line-through" : "none",
+                color: item.crossed ? "grey" : "#000",
+                backgroundColor: item.crossed ? "#eef" : "#fff"
+               }
             ]}
           >
             {item.name}
@@ -38,12 +41,19 @@ const styles = StyleSheet.create({
   list: {
     width: '90%',
     alignContent: 'center',
-    backgroundColor: '#fff',
+    backgroundColor: '#f2f2f2',
   },
   itemText: {
-    textAlign: 'left',
-    paddingVertical: 8,
-    fontSize: 16,
-    color: '#000',
+    flexDirection: 'row',
+    alignItems: 'center',   
+    borderRadius: 2,
+    padding: 16,
+    marginBottom: 12,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+
+
   },
 });
